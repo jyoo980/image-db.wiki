@@ -9,4 +9,7 @@ At its core, `image-db` is a barebones image/image metadata repository that prio
 
 # Frameworks
 
-TODO
+| Component     | Name      | Rationale                                                                                                                                                                                                       |
+|---------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Web framework | Scalatra  | Easy interoperablity with JavaScript (for future frontend work). Lightweight, considered to be a "micro"  web framework. Proven in production; used by Netflix, the BBC, and more. Rich existing documentation. |
+| Testing       | ScalaTest | The de-facto testing framework for Scala. Enables rich BDD-type assertions.                                                                                                                                     |
