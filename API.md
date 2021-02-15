@@ -17,12 +17,12 @@ Response
 }
 ```
 
-`GET /images/:author`
+`GET /images/author/:author`
 
 
 * `author`: the author for which you want to retrieve images
 
-Returns a list of images that belong to the given `:author` parameter.
+Returns a list of images that belong to the given author parameter.
 
 Usage: `curl localhost:8080/images/john`
 
@@ -40,7 +40,7 @@ Response
 
 * `author`: the author for which you want to retrieve all image metadata for.
 
-Returns a list of metadata of the images that belong to the given `author`
+Returns a list of metadata of the images that belong to the given author
 
 Usage: `curl localhost:8080/images/metadata/author/yoo`
 
@@ -73,13 +73,11 @@ Response
 }
 ```
 
-
-
-
-
 `GET /images/metadata/:id`
 
 * `id`: the image for you you want to retrieve metadata.
+
+Returns the metadata of an image with the given id.
 
 Usage: `curl localhost:8080/images/metadata/mystery-image.gif`
 
@@ -93,5 +91,41 @@ Response
     "ext" : "gif",
     "location" : "./mystery-image.gif"
   }
+}
+```
+
+# POST Routes
+
+`POST /images/:author/:id`
+
+* `author`: the author to which the image you are uploading belongs.
+* `id`: the id of the image you are uploading.
+
+Creates a record of an image with a given author and id in the database.
+
+Usage: `curl -F "image=../fun-meme.png" localhost:8080/images/yoo/some-image`
+
+Response
+```json
+{
+  "results" : "some-image"
+}
+```
+
+# DELETE Routes
+
+`DELETE /images/:author/:id`
+
+* `author`: the author to which the image you are deleting belongs.
+* `id`: the id of the image you are deleting.
+
+Deletes the image with the given author and id from the database.
+
+Usage: `curl -X DELETE localhost:8080/images/yoo/some-image`
+
+Results
+```json
+{
+  "results" : 1
 }
 ```
