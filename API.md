@@ -123,9 +123,25 @@ Deletes the image with the given author and id from the database.
 
 Usage: `curl -X DELETE localhost:8080/images/yoo/some-image`
 
-Results
+Response
 ```json
 {
   "results" : 1
 }
 ```
+
+`DELETE /image/author/:author`
+
+* `author`: the author to which the images you are deleting belong.
+
+Bulk-deletes images that belong to the given author.
+
+Usage: `curl -X DELETE localhost:8080/images/author/yoo`
+
+Response
+```json
+{
+  "results" : 10
+}
+```
+
