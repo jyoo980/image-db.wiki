@@ -1,1 +1,1 @@
-![](https://imgur.com/a/cFd1BjU)
+![](https://github.com/jyoo980/image-db/blob/master/docs/arch.png)
