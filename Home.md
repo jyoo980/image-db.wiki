@@ -4,3 +4,4 @@ This is the documentation for `image-db`, a simple image database and associated
 
 * [Stack and Installation](https://github.com/jyoo980/image-db/wiki/Stack-and-Installation)
 * [API](https://github.com/jyoo980/image-db/wiki/API)
+* [General Architecture](https://github.com/jyoo980/image-db/wiki/General-Architecture)
