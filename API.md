@@ -24,7 +24,7 @@ Response
 
 Returns a list of images that belong to the given author parameter.
 
-Usage: `curl localhost:8080/images/john`
+Usage: `curl localhost:8080/images/author/john`
 
 Response
 ```json
